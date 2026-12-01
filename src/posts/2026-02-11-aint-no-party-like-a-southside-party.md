@@ -22,74 +22,51 @@ Five intense rounds of EC 93/94 were played with a diverse and unlikely selectio
 
 **Deck Lists**
 
-![Oliver - 4c Atog](/assets/images/southside-party/image41.jpg)
-_Oliver - 4c Atog_
+![_Oliver - 4c Atog_](/assets/images/southside-party/image41.jpg)
 
-![Lorien - UW Esper](/assets/images/southside-party/image14.jpg)
-_Lorien - UW Esper_
+![_Lorien - UW Esper_](/assets/images/southside-party/image14.jpg)
 
-![Piquardo - RUG](/assets/images/southside-party/image27.jpg)
-_Piquardo - RUG_
+![_Piquardo - RUG_](/assets/images/southside-party/image27.jpg)
 
-![Matt - DaboTig/DibaTog](/assets/images/southside-party/image22.jpg)
-_Matt - DaboTig/DibaTog_
+![_Matt - DaboTig/DibaTog_](/assets/images/southside-party/image22.jpg)
 
-![Adam - Story Time](/assets/images/southside-party/image12.jpg)
-_Adam - Story Time_
+![_Adam - Story Time_](/assets/images/southside-party/image12.jpg)
 
-![Enrique - UBR Sol'kanar](/assets/images/southside-party/image8.jpg)
-_Enrique - UBR Sol'kanar_
+![_Enrique - UBR Sol'kanar_](/assets/images/southside-party/image8.jpg)
 
-![Shane - "The Special"](/assets/images/southside-party/image20.jpg)
-_Shane - "The Special"_
+![_Shane - "The Special"_](/assets/images/southside-party/image20.jpg)
 
-![Carter - Ssssssssstasis](/assets/images/southside-party/image38.jpg)
-_Carter - Ssssssssstasis_
+![_Carter - Ssssssssstasis_](/assets/images/southside-party/image38.jpg)
 
-![Moss - Atog](/assets/images/southside-party/image37.jpg)
-_Moss - Atog_
+![_Moss - Atog_](/assets/images/southside-party/image37.jpg)
 
-![Rob - Mono Green wif da bifh](/assets/images/southside-party/image1.jpg)
-_Rob - Mono Green wif da bifh_
+![_Rob - Mono Green wif da bifh_](/assets/images/southside-party/image1.jpg)
 
-![Brie - Shahrazad Story Time](/assets/images/southside-party/image32.jpg)
-_Brie - Shahrazad Story Time_
+![_Brie - Shahrazad Story Time_](/assets/images/southside-party/image32.jpg)
 
-![Ben - Dreams Combo + Creatures](/assets/images/southside-party/image23.jpg)
-_Ben - Dreams Combo + Creatures_
+![_Ben - Dreams Combo + Creatures_](/assets/images/southside-party/image23.jpg)
 
-![Rohr - Titania's Prison](/assets/images/southside-party/image26.jpg)
-_Rohr - Titania's Prison_
+![_Rohr - Titania's Prison_](/assets/images/southside-party/image26.jpg)
 
-![Andy Mac - UW Flyers](/assets/images/southside-party/image6.jpg)
-_Andy Mac - UW Flyers_
+![_Andy Mac - UW Flyers_](/assets/images/southside-party/image6.jpg)
 
-![Sanders - BU Harsh Times on the Southside](/assets/images/southside-party/image11.jpg)
-_Sanders - BU Harsh Times on the Southside_
+![_Sanders - BU Harsh Times on the Southside_](/assets/images/southside-party/image11.jpg)
 
-![Keenan - 5c Dreams combo](/assets/images/southside-party/image10.png)
-_Keenan - 5c Dreams combo_
+![_Keenan - 5c Dreams combo_](/assets/images/southside-party/image10.png)
 
-![Joe C. - Thallid Salad](/assets/images/southside-party/image17.jpg)
-_Joe C. - Thallid Salad_
+![_Joe C. - Thallid Salad_](/assets/images/southside-party/image17.jpg)
 
-![David V. - 4c Aggro](/assets/images/southside-party/image2.jpg)
-_David V. - 4c Aggro_
+![_David V. - 4c Aggro_](/assets/images/southside-party/image2.jpg)
 
-![Cousin Gus - "OGombie"](/assets/images/southside-party/image19.jpg)
-_Cousin Gus - "OGombie"_
+![_Cousin Gus - "OGombie"_](/assets/images/southside-party/image19.jpg)
 
-![Dave - Livin' Plane (L-I-V-I-N)](/assets/images/southside-party/image21.jpg)
-_Dave - Livin' Plane (L-I-V-I-N)_
+![_Dave - Livin' Plane (L-I-V-I-N)_](/assets/images/southside-party/image21.jpg)
 
-![Caleb - Dead Guy Ale](/assets/images/southside-party/image9.jpg)
-_Caleb - Dead Guy Ale_
+![_Caleb - Dead Guy Ale_](/assets/images/southside-party/image9.jpg)
 
-![Miguel - Mono Black](/assets/images/southside-party/image16.jpg)
-_Miguel - Mono Black_
+![_Miguel - Mono Black_](/assets/images/southside-party/image16.jpg)
 
-![JP - Mono Green](/assets/images/southside-party/image39.jpg)
-_JP - Mono Green_
+![_JP - Mono Green_](/assets/images/southside-party/image39.jpg)
 
 **HOT ACTION**
 
