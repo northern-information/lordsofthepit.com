@@ -6,6 +6,8 @@ date: 2026-11-30
 category: Blog
 ---
 
+![](/assets/images/banners/fumarole.jpg)
+
 The Lords of the Pit gathered at DMen Tap on November 14, 2026 for our ninth annual Fall Brawl. A total of 22 mages met for five rounds of OS95 spellslinging, with the field consisting of several prodigal sorcerers not seen in many seasons. Fall Brawl 9 was held in support of [The Ark Initiative](https://www.arkinitiativeltd.org/), to which the Lords donated $793 to help fund street-level meal service to needy people.
 
 Below are reports on the day’s action by our own Lords Velasco & Schriver. Additionally, Lord Gura posted his own retrospective [here](https://kismetoldschool.blogspot.com/2026/11/fall-brawl-ix-lorehound-1995.html?m=1). Finally, mark your calendars now, because with next year’s Fall Brawl being our tenth anniversary, Demonic Consultation will be Unrestricted.
