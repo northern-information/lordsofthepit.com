@@ -1,6 +1,6 @@
 ---
 layout: post
-author: Lords Velasco & Schriver
+author: Mosstodon
 title: "The Fall Classic Retvrns"
 date: 2026-11-30
 category: Blog
