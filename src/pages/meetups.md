@@ -18,8 +18,6 @@ permalink: /meetups/
 
 ![](/assets/images/FB7.png)
 
-![](/assets/images/CCC3.jpg)
-
 ![](/assets/images/summershandy.png)
 
 ![](/assets/images/2023/fabledtriplecrownclean2.png)

@@ -151,10 +151,6 @@ As always, this was a great day filled with great games, drinks and waxing indul
 
 ![](/assets/images/2019/12/Steamer.jpg)
 
-![](/assets/images/2019/12/Enrique-v-Jaco.tif)
-
-![](/assets/images/2019/12/Enrique-v-Jaco-1.tif)
-
 ![](/assets/images/2019/12/Ron-v-Vincent2.jpg)
 
 ## Flashback to Party of the Pit Lords, 12/03/2016
